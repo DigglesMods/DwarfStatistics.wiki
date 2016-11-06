@@ -7,6 +7,7 @@ Diese Mod erweitert die Zwergenstatistik um Sortierfunktionen. ([von zed2000](ht
 * Die gewählte Sortierung wird beibehalten über alle 6 Untermenüs "Standard", "Produktion", "Kampf", "Inventory", "Familie".
 * Es kann nur in einer Reihenfolge sortiert werden.
 * [kleine Anleitung](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=163#p789)
+
 ##English
 * Extended Dwarf statistics (sortable, more submenues)
 * [short description (german)](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=163#p789)
