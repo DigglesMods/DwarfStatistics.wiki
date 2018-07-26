@@ -1,5 +1,5 @@
 # Zwergenstatistik/DwarfStatistics
-##Deutsch
+## Deutsch
 Diese Mod erweitert die Zwergenstatistik um Sortierfunktionen. ([von zed2000](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=163))
 * Im Untermenü "Standard" kann nach Name, Gesundheit, Ernährung, Aufmerksamkeit, Stimmung, Alter sortiert werden.
 * Im Untermenü "Produktion" kann nach Name, Nahrung, Holz, Steine, Metalle, Transport, Alchemie, Service sortiert werden.
@@ -8,6 +8,6 @@ Diese Mod erweitert die Zwergenstatistik um Sortierfunktionen. ([von zed2000](ht
 * Es kann nur in einer Reihenfolge sortiert werden.
 * [kleine Anleitung](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=163#p789)
 
-##English
+## English
 * Extended Dwarf statistics (sortable, more submenues)
 * [short description (german)](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=163#p789)
